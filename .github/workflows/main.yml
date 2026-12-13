@@ -68,7 +68,7 @@ jobs:
 
       - uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
         with:
-          version: v2.15.0
+          version: v2.16.0
 
   # From v2 onwards the module path must end in /vN, and Release Please never edits go.mod. This
   # stops a breaking-change commit from tagging a major that no module path can import.
